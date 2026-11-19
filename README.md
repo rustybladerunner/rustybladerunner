@@ -1,5 +1,3 @@
-<img src="assets/terminal-bio.svg?v=missingno-encounter" width="100%" alt="Vault terminal: rustybladerunner — local tools, games, utilities; most work is not on GitHub; impossibletask.dev" />
-
 <!--
   Profile README for github.com/rustybladerunner
   The stack is one falling-column graphic, not a row of icons.
@@ -12,6 +10,8 @@
 I build local AI tools, desktop utilities, and interactive worlds. My background includes public safety and defense technology. My engineering work focuses on how to test agent decisions and how to make automated tools easier to operate.
 
 Field Notes Academy is where I teach those methods through short, worked examples. [Try the public lesson on evaluating alerting systems](https://github.com/rustybladerunner/field-notes-academy-samples#can-you-rank-two-alerting-systems).
+
+<img src="assets/terminal-bio.svg?v=missingno-encounter" width="100%" alt="Vault terminal: rustybladerunner — local tools, games, utilities; most work is not on GitHub; impossibletask.dev" />
 
 ## Selected projects
 
