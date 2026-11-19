@@ -7,24 +7,24 @@
   Cards carry the title; the whole card is the link.
 -->
 
-# Local tools. Open experiments. Interactive worlds.
+# Software engineering and technical education
 
-I build local AI tools, desktop utilities, and interactive worlds. Public safety and defense technology are part of that background. I care about clear behavior, useful tools, and evidence that a change worked.
+I build local AI tools, desktop utilities, and interactive worlds. My background includes public safety and defense technology. My engineering work focuses on how to test agent decisions and how to make automated tools easier to operate.
 
-These are selected public projects. The research is experimental; each repo explains what was tested and what remains unproven.
+Field Notes Academy is where I teach those methods through short, worked examples. [Try the public lesson on evaluating alerting systems](https://github.com/rustybladerunner/field-notes-academy-samples#can-you-rank-two-alerting-systems).
 
-## Project showcase
+## Selected projects
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/rustybladerunner/impossible-task-skills"><img src="assets/card-impossible-task-skills-collectible.png" width="100%" alt="Impossible Task Skills — Read the gauge. Fix it once. Method skills for agent work: 17 core skills and 14 short lens editions." /></a>
-<p>Method skills for agent work: 17 core skills, 14 short lens editions and measured trigger results. Written in controlled technical English.</p>
+<p>Reusable procedures for coding agents, with full and condensed editions. The repository includes measurements of when the instructions trigger.</p>
 <p><a href="https://github.com/rustybladerunner/impossible-task-skills#readme">Browse the skills</a> · <a href="https://impossibletask.dev/skills/">Read them on the site</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/rustybladerunner/obs-director-mcp"><img src="assets/card-obs-director-mcp-collectible.png" width="100%" alt="OBS Director — Set the scene. Run the cue. Local OBS Studio control over MCP, with checked results; Python." /></a>
-<p>Control OBS Studio from an MCP client. A cue runs its steps in order, and local code checks and records each result. An alpha under the MIT license.</p>
+<p>Control OBS Studio locally from an MCP client. Define a sequence of production steps and inspect the recorded result of each step. Available as an MIT-licensed alpha.</p>
 <p><a href="https://github.com/rustybladerunner/obs-director-mcp#readme">Read the README</a> · <a href="https://github.com/rustybladerunner/obs-director-mcp/releases">Releases</a></p>
 </td>
 <td width="33%" valign="top">
@@ -36,27 +36,33 @@ These are selected public projects. The research is experimental; each repo expl
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/rustybladerunner/jev-skills"><img src="assets/card-jev-skills-collectible.png" width="100%" alt="jev-skills — Prove the change. Test the claim. Two workflows for integration review and bounded experiments, with Python examples." /></a>
-<p>Jev's business review: where the decision models fit, what we have tested, and where the evidence stops. Includes workflows for integration review and bounded experiments.</p>
-<p><a href="https://github.com/rustybladerunner/jev-skills#readme">Use cases and business review</a> · <a href="https://github.com/rustybladerunner/jev-skills/tree/main/jev-integrate">Integration workflow</a></p>
+<p>Two workflows for evaluating Jev decision models. The examples cover integration review and small experiments, including cases where the additional decision cost outweighed the benefit.</p>
+<p><a href="https://github.com/rustybladerunner/jev-skills#readme">Experiments and findings</a> · <a href="https://github.com/rustybladerunner/jev-skills/tree/main/jev-integrate">Integration workflow</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/rustybladerunner/vigilant-cogwheel"><img src="assets/card-vigilant-cogwheel-collectible.png" width="100%" alt="Vigilant Cogwheel — Tune locally. Test the result. Experimental LoRA workflow for Ministral-3B, using Python and Unsloth." /></a>
-<p>An earlier experiment in local LoRA fine-tuning for Ministral-3B, with a CLI and sample data. Setup and performance claims need a fresh validation pass.</p>
+<p>A local LoRA training workflow for Ministral-3B. Includes sample data, dataset checks and trainer contract tests. End-to-end GPU training and model quality remain unverified.</p>
 <p><a href="https://github.com/rustybladerunner/vigilant-cogwheel#readme">Read the workflow</a></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/rustybladerunner/field-notes-academy-samples"><img src="assets/card-field-notes-academy.png" width="100%" alt="Field Notes Academy. Of 24 assigned checks per system, A has 18 confirmed passes and B has 17." /></a>
+<p>Short technical lessons built around an engineering decision. In the public sample, compare two alerting systems and see how unread checks affect the ranking.</p>
+<p><a href="https://github.com/rustybladerunner/field-notes-academy-samples#can-you-rank-two-alerting-systems">Work through the lesson</a> · <a href="https://github.com/rustybladerunner/field-notes-academy-samples/blob/main/calculate.py">Reproduce the numbers</a></p>
 </td>
 </tr>
 </table>
 
 <details>
-<summary>Earlier work · 3 projects</summary>
+<summary>Additional projects and notes</summary>
 
-Earlier tools, demos, and research notes.
+Browser experiments, systems tools, and engineering notes.
 
 | Project | What it is |
 | :--- | :--- |
-| [alphalight](https://github.com/rustybladerunner/alphalight) | A small browser light experiment with 10 Hz and 40 Hz modes. |
+| [alphalight](https://github.com/rustybladerunner/alphalight) | A browser light experiment with requested 10 Hz and 40 Hz playback. Read the flashing-light warning before using the demo. |
 | [signaled-gear](https://github.com/rustybladerunner/signaled-gear) | Personal research notes distilled from public talks on agentic coding. |
-| [Integrated-API-Bridge](https://github.com/rustybladerunner/Integrated-API-Bridge) | A Flask / spyne demo connecting REST and SOAP services. |
+| [Integrated-API-Bridge](https://github.com/rustybladerunner/Integrated-API-Bridge) | Two independent examples expose synthetic camera events through REST (Flask) and SOAP (Spyne). |
+| [Oligarchy](https://github.com/rustybladerunner/Oligarchy) | A QEMU-based automation harness for testing Omarchy releases and recording the outcomes. |
 
 </details>
 
