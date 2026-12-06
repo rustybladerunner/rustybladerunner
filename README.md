@@ -11,7 +11,7 @@ I build local AI tools, desktop utilities, and interactive worlds. My background
 
 Field Notes Academy is where I teach those methods through short, worked examples. [Try the public lesson on evaluating alerting systems](https://github.com/rustybladerunner/field-notes-academy-samples#can-you-rank-two-alerting-systems).
 
-<img src="assets/terminal-bio.svg?v=missingno-encounter" width="100%" alt="Vault terminal: rustybladerunner — local tools, games, utilities; most work is not on GitHub; impossibletask.dev" />
+<img src="assets/terminal-bio.svg?v=operator-record" width="100%" alt="Terminal: rustybladerunner — local tools, games, utilities; most work is not on GitHub; impossibletask.dev" />
 
 ## Selected projects
 
