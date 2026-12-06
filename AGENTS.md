@@ -1,14 +1,15 @@
 # Public profile edits
 
 Keep the writing direct and specific. Use the Google developer documentation
-style guide as a reference; favor short sentences and consistent terms. Do not
-claim ASD-STE100 compliance. Preserve the illustrated cards and terminal header.
+style guide as a reference; favor short sentences and consistent terms.
 
-Before publishing, review the exact diff, commit metadata, linked destinations,
-and new assets for secrets and personal information. Inspect visible image
-content and embedded metadata. Do not copy private project names, local paths,
-customer records, contact details, or private logs into this repo. Use the public
-GitHub handle and a GitHub noreply address for commits. Pattern scans support
+`python3 tools/check.py` enforces commit emails, README asset links, the
+terminal header, home paths, emails, the private-name denylist, and no
+ASD-STE100 claim. Run its tests with `python3 -m unittest discover tools`.
+
+Before publishing, review the exact diff and new assets for secrets and
+personal information. Inspect visible image content and embedded metadata. Do
+not copy customer records or private logs into this repo. Pattern scans support
 review; they do not prove that content is safe.
 
 Describe experiments with their limits. Link results to evidence, and do not
