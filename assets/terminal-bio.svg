@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-labelledby="t d">
 <title id="t">rustybladerunner — terminal</title>
-<desc id="d">A Ghostty-style glass terminal over Matrix rain. A terminal lock screen is hacked, then the operator record for rustybladerunner is dumped: surface impossibletask.dev; public repos vigilant-cogwheel, alphalight, signaled-gear, Integrated-API-Bridge, aldertrace, jev-skills; an unnamed private experiment; stack Rust, TypeScript, Python, local inference; most of the work is not on GitHub.</desc>
+<desc id="d">A Ghostty-style glass terminal over green-code rain. A terminal lock screen is hacked, then the operator record for rustybladerunner is dumped: surface impossibletask.dev; public repos vigilant-cogwheel, alphalight, signaled-gear, Integrated-API-Bridge, aldertrace, jev-skills; an unnamed private experiment; stack Rust, TypeScript, Python, local inference; most of the work is not on GitHub.</desc>
 <defs>
   <clipPath id="win"><rect x="16" y="14" width="848" height="312" rx="12"/></clipPath>
   <clipPath id="content"><rect x="16" y="48" width="848" height="278"/></clipPath>
@@ -77,7 +77,7 @@
 <!-- window: everything below is clipped to the rounded window; the canvas outside stays transparent -->
 <rect x="16" y="14" width="848" height="312" rx="12" fill="#0a0d0b" filter="url(#shadow)"/>
 <g clip-path="url(#win)">
-  <!-- wallpaper: black, CRT grid, Matrix rain, vignette — bound to the content area -->
+  <!-- wallpaper: black, CRT grid, green-code rain, vignette — bound to the content area -->
   <g clip-path="url(#content)">
     <rect x="16" y="48" width="848" height="278" fill="#03060a"/>
 <line x1="10.6" y1="48" x2="10.6" y2="326" stroke="#39ff14" stroke-width="0.6" opacity="0.05"/>
@@ -163,10 +163,10 @@
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.6651253;0.6727918;1" calcMode="linear" dur="36.5s" begin="0s" repeatCount="indefinite"/>
     <text x="44" y="76" textLength="249.6" lengthAdjust="spacing" font-weight="bold"><tspan fill="#D4B45A">IMPOSSIBLE TASK // TERMINAL v2.1</tspan></text>
     <text x="44" y="97" textLength="140.4" lengthAdjust="spacing"><tspan fill="#D4B45A">ENTER PASSWORD NOW</tspan></text>
-    <g clip-path="url(#c2)"><text x="44" y="118" textLength="62.4" lengthAdjust="spacing"><tspan fill="#FFB000">&gt; </tspan><tspan fill="#FFB000">TYRELL</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="44" y="118" textLength="62.4" lengthAdjust="spacing"><tspan fill="#FFB000">&gt; </tspan><tspan fill="#FFB000">PASSWD</tspan></text></g>
     <g clip-path="url(#c3)"><text x="106.4" y="118" textLength="265.2" lengthAdjust="spacing"><tspan fill="#3fae2a">  ........ </tspan><tspan fill="#ff5f57">ACCESS DENIED</tspan><tspan fill="#3fae2a">  [2 LEFT]</tspan></text></g>
-    <g clip-path="url(#c4)"><text x="44" y="139" textLength="62.4" lengthAdjust="spacing"><tspan fill="#FFB000">&gt; </tspan><tspan fill="#FFB000">JOSHUA</tspan></text></g>
-    <g clip-path="url(#c5)"><text x="106.4" y="139" textLength="436.8" lengthAdjust="spacing"><tspan fill="#3fae2a">  ...... </tspan><tspan fill="#ff5f57">ACCESS DENIED</tspan><tspan fill="#3fae2a">  [1 LEFT]</tspan><tspan fill="#7CFF6B">   SHALL WE PLAY A GAME?</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="44" y="139" textLength="62.4" lengthAdjust="spacing"><tspan fill="#FFB000">&gt; </tspan><tspan fill="#FFB000">QWERTY</tspan></text></g>
+    <g clip-path="url(#c5)"><text x="106.4" y="139" textLength="436.8" lengthAdjust="spacing"><tspan fill="#3fae2a">  ...... </tspan><tspan fill="#ff5f57">ACCESS DENIED</tspan><tspan fill="#3fae2a">  [1 LEFT]</tspan><tspan fill="#7CFF6B">   TRY THE OTHER DOOR...</tspan></text></g>
     <g clip-path="url(#c6)"><text x="44" y="160" textLength="179.4" lengthAdjust="spacing"><tspan fill="#FFB000">&gt; </tspan><tspan fill="#FFB000">Y  --  RUN breach.exe</tspan></text></g>
     <g opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1338911;0.1339178;0.6727918;0.6728185;1" calcMode="discrete" dur="36.5s" begin="0s" repeatCount="indefinite"/>
@@ -210,13 +210,13 @@
     <animate attributeName="opacity" values="1;0" keyTimes="0;0.55" calcMode="discrete" dur="1.1s" begin="0s" repeatCount="indefinite"/>
   </rect>
 </g>
-<!-- MissingNo encounter: a four-second corrupted cartridge interlude. -->
-<g id="missingno-encounter" opacity="0" clip-path="url(#content)" font-family="Consolas, 'Courier New', monospace" font-weight="bold">
+<!-- Null-entry encounter: a four-second corrupted cartridge interlude. -->
+<g id="null-entry-encounter" opacity="0" clip-path="url(#content)" font-family="Consolas, 'Courier New', monospace" font-weight="bold">
  <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0.0000000;0.2958904;0.4104110;0.4112329;1.0000000" calcMode="discrete" dur="36.5s" repeatCount="indefinite"/>
  <rect x="16" y="48" width="848" height="278" fill="#b5c58d"/>
  <path d="M40 64H840V310H40Z" fill="none" stroke="#263d28" stroke-width="4"/>
- <text x="66" y="98" font-size="24" fill="#162b20">MISSINGNO.</text>
- <text x="66" y="125" font-size="16" fill="#263d28">No. 000     :L ???</text>
+ <text x="66" y="98" font-size="24" fill="#162b20">NULL.ENTRY</text>
+ <text x="66" y="125" font-size="16" fill="#263d28">ID  000     :L ???</text>
  <text x="66" y="158" font-size="17" fill="#162b20">HP</text>
  <path d="M102 147H342V163H102Z" fill="none" stroke="#263d28" stroke-width="3"/>
  <path d="M107 152H271V158H107Z M285 146H298V164H285Z M309 152H352V158H309Z" fill="#496442"/>
@@ -225,7 +225,7 @@
  <animateTransform attributeName="transform" type="translate" values="0 0;0 0;6 0;-6 0;0 0;0 0" keyTimes="0.0000000;0.3479452;0.3512329;0.3545205;0.3578082;1.0000000" calcMode="discrete" dur="36.5s" repeatCount="indefinite"/>
  </g>
  <path d="M52 232H828V300H52Z M60 240H820V292H60Z" fill="#cad7a0" stroke="#263d28" stroke-width="3"/>
- <text x="80" y="272" font-size="22" fill="#162b20">WILD MISSINGNO. APPEARED!</text>
+ <text x="80" y="272" font-size="22" fill="#162b20">A STRAY NULL.ENTRY WAKES!</text>
  <text x="725" y="274" font-size="15" fill="#263d28">x128</text>
  <g opacity="0" fill="#162b20"><path d="M16 115H864V121H16Z M110 179H838V186H110Z M16 283H370V289H16Z"/>
  <animate attributeName="opacity" values="0;0.45;0;0.25;0;0" keyTimes="0.0000000;0.3890411;0.3923288;0.4005479;0.4046575;1.0000000" calcMode="discrete" dur="36.5s" repeatCount="indefinite"/>
