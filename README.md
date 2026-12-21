@@ -40,11 +40,6 @@ Field Notes Academy is where I teach those methods through short, worked example
 <p><a href="https://github.com/rustybladerunner/jev-skills#readme">Experiments and findings</a> · <a href="https://github.com/rustybladerunner/jev-skills/tree/main/jev-integrate">Integration workflow</a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/rustybladerunner/vigilant-cogwheel"><img src="assets/card-vigilant-cogwheel-collectible.png" width="100%" alt="Vigilant Cogwheel — Tune locally. Test the result. Experimental LoRA workflow for Ministral-3B, using Python and Unsloth." /></a>
-<p>A local LoRA training workflow for Ministral-3B. Includes sample data, dataset checks and trainer contract tests. End-to-end GPU training and model quality remain unverified.</p>
-<p><a href="https://github.com/rustybladerunner/vigilant-cogwheel#readme">Read the workflow</a></p>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/rustybladerunner/field-notes-academy-samples"><img src="assets/card-field-notes-academy.png" width="100%" alt="Field Notes Academy. Of 24 assigned checks per system, A has 18 confirmed passes and B has 17." /></a>
 <p>Short technical lessons built around an engineering decision. In the public sample, compare two alerting systems and see how unread checks affect the ranking.</p>
 <p><a href="https://github.com/rustybladerunner/field-notes-academy-samples#can-you-rank-two-alerting-systems">Work through the lesson</a> · <a href="https://github.com/rustybladerunner/field-notes-academy-samples/blob/main/calculate.py">Reproduce the numbers</a></p>
@@ -55,13 +50,10 @@ Field Notes Academy is where I teach those methods through short, worked example
 <details>
 <summary>Additional projects and notes</summary>
 
-Browser experiments, systems tools, and engineering notes.
+Systems tools.
 
 | Project | What it is |
 | :--- | :--- |
-| [alphalight](https://github.com/rustybladerunner/alphalight) | A browser light experiment with requested 10 Hz and 40 Hz playback. Read the flashing-light warning before using the demo. |
-| [signaled-gear](https://github.com/rustybladerunner/signaled-gear) | Personal research notes distilled from public talks on agentic coding. |
-| [Integrated-API-Bridge](https://github.com/rustybladerunner/Integrated-API-Bridge) | Two independent examples expose synthetic camera events through REST (Flask) and SOAP (Spyne). |
 | [Oligarchy](https://github.com/rustybladerunner/Oligarchy) | A QEMU-based automation harness for testing Omarchy releases and recording the outcomes. |
 
 </details>
