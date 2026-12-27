@@ -2,7 +2,8 @@
 
 Keep the writing direct and specific. Use the Google developer documentation
 style guide as a reference; favor short sentences and consistent terms. Do not
-claim ASD-STE100 compliance. Preserve the illustrated cards and terminal header.
+claim ASD-STE100 compliance. Preserve the animated terminal header and favor
+real application screenshots over synthetic fantasy artwork.
 
 Before publishing, review the exact diff, commit metadata, linked destinations,
 and new assets for secrets and personal information. Inspect visible image
